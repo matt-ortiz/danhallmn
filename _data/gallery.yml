@@ -58,3 +58,34 @@ photos:
     caption: "Dan and Valerie Hall"
   - image: /assets/img/gallery/dan-and-valerie-shore.jpg
     caption: "Dan and Valerie Hall"
+      - image: /assets/img/gallery/20230120_113759.jpg
+          caption: "Kendall Qualls speaking at Capitol Prayer Network event"
+              date: 2023-01-20
+                - image: /assets/img/gallery/20230224_114500.jpg
+                    caption: "Marcus Bachman, featured speaker at State Intercessors' gathering"
+                        date: 2023-02-24
+                          - image: /assets/img/gallery/20221229_101524.jpg
+                              caption: "Capitol Prayer Network Intercessors' meeting at the Minnesota State Capitol"
+                                  date: 2022-12-29
+                                    - image: /assets/img/gallery/20171204_101144.jpg
+                                        caption: "Meeting with Scott County Sheriff"
+                                            date: 2017-12-04
+                                              - image: /assets/img/gallery/20171130_123920.jpg
+                                                  caption: "National Education Integrity Gathering - discussing biblical principles in education"
+                                                      date: 2017-11-30
+                                                        - image: /assets/img/gallery/20171103_130326.jpg
+                                                            caption: "With Texas Speaker of the House and his wife at Wall Builders Conference"
+                                                                date: 2017-11-03
+                                                                  - image: /assets/img/gallery/130206_DO_0397.jpg
+                                                                      caption: "Discussing legislation with Minnesota State Senator Michelle Housley on the House floor"
+                                                                          date: 2013-02-06
+                                                                            - image: /assets/img/gallery/190403_DO_0448.jpg
+                                                                                caption: "Meeting with former Minnesota State Senator Tom Neville"
+                                                                                    date: 2019-04-03
+                                                                                      - image: /assets/img/gallery/160522_DO_0093.jpg
+                                                                                          caption: "With son-in-law and former Minnesota State Representative Chad Anderson"
+                                                                                              date: 2016-05-22
+                                                                                                - image: /assets/img/gallery/IMG_7126.jpg
+                                                                                                    caption: "With ministry partners and chaplains John and Sue Campbell"
+                                                                                                      - image: /assets/img/gallery/Postflight.jpg
+                                                                                                          caption: "Civil Air Patrol flight - expanding ministry reach across the region"
