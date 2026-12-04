@@ -1,7 +1,4 @@
 ---
-# TODO: delete these two lines once Dan has written this page
-noindex: true
-sitemap: false
 header_image: /assets/img/header/pastors.jpg
 layout: page
 title: For Ministry Leaders
