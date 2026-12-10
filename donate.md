@@ -20,18 +20,18 @@ spiritual support to government leaders and to the world of politics.
 
 ## Give by mail
 
-Checks can be made out to **IMF**, with **Dan Hall** in the memo line, and
+Checks can be made out to **IMF - Dan Hall**, and
 mailed to:
 
-> {{ site.mail_to }}
+> {{ site.mail_to }},
 > {{ site.mail_address_1 }}
 > {{ site.mail_address_2 }}
 
 ## About your gift
 
 Donations are **tax-deductible** and are processed securely by
-**{{ site.kindful_org }}** through Kindful. Dan Hall Ministry never sees or
+**{{ site.kindful_org }}** through Kindful. Dan Hall Ministries never sees or
 stores your payment information.
 
-Thank you for supporting Dan's ministry and his dedication to faith, prayer,
+Thank you for supporting Dan and Valerie's ministry and their dedication to faith in Christ, prayer,
 and religious freedom.
